@@ -1,0 +1,27 @@
+# LibreOffice / OpenDocument temporary files
+.~lock.*#
+*.~lock.*#
+*.bak
+*.tmp
+*.temp
+
+# LibreOffice user/profile artifacts
+user/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Builds / pacotes gerados localmente
+build/
+dist/
+*.zip
